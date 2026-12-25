@@ -1,5 +1,13 @@
 # @fungi.computer/cli-version
 
+## 0.0.4
+
+### Patch Changes
+
+- Changes since 0.0.3:
+
+  - fix(deps): update undici, the MCP server, Wrangler, semver and smol-toml
+
 ## 0.0.3
 
 ### Patch Changes
