@@ -79,8 +79,7 @@ The [API reference](docs/api/README.md) documents both functions.
 
 Spore bundles this module into its CLI, but its public source still imports the
 package. An independent public package gives a standalone Spore checkout a
-declared installable dependency. This release preparation does not itself
-publish the package.
+declared installable dependency.
 
 The parser trims surrounding whitespace, rejects extra output, validates the
 version token with semver, and bounds that token to 128 characters. It does not

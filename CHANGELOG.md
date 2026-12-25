@@ -1,5 +1,13 @@
 # @fungi.computer/cli-version
 
+## 0.0.5
+
+### Patch Changes
+
+- Changes since 0.0.4:
+
+  - fix(cli-version): drop the pre-release note from the README
+
 ## 0.0.4
 
 ### Patch Changes
